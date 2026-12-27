@@ -4,6 +4,7 @@ I’m based in Amsterdam and have 12+ years of experience testing fintech produc
 
 ### Selected projects
 
+- [Hunter](https://github.com/LiviuBelibou/hunter) — Screen sample QA vacancies, explain each decision and preserve application history across scans. Automated tests cover duplicates, exclusions and score boundaries. [Try the live demo](https://liviubelibou.github.io/hunter/)
 - [API and SQL integration](https://github.com/LiviuBelibou/qa-automation-api-sql-playwright) — Compare API responses with PostgreSQL records and check order totals, duplicate handling and transaction rollback.
 - [SauceDemo UI](https://github.com/LiviuBelibou/qa-automation-saucedemo-playwright) — Test login, shopping carts and checkout across Chromium, Firefox and WebKit, with accessibility checks using axe-core.
 - [Restful Booker API](https://github.com/LiviuBelibou/qa-automation-restful-booker-api-playwright) — Test authentication and booking workflows, including invalid requests and JSON schema validation.
